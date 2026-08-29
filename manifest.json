@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube PiP Custom Menu",
+  "version": "1.1",
+  "description": "Adds a Picture-in-Picture option to YouTube's video right-click menu.",
+  "permissions": ["scripting"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
